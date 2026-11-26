@@ -1,0 +1,7 @@
+build/
+data/input/
+data/output/
+presentation/audio/
+presentation/rendered_slides/
+__pycache__/
+*.pyc

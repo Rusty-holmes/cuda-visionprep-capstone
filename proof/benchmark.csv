@@ -1,0 +1,6 @@
+operation,images,pixels_per_operation,cuda_kernel_ms,cuda_megapixels_per_second,numpy_reference_ms,reference_over_kernel_ratio
+gaussian,256,4194304,1.0822,3875.72,242.2559,223.86
+sobel,256,4194304,0.5301,7912.29,228.3261,430.72
+threshold,256,4194304,0.5247,7993.72,32.9741,62.84
+sharpen,256,4194304,0.5293,7924.25,87.5084,165.33
+denoise_sobel,256,4194304,0.8638,4855.64,507.6398,587.68

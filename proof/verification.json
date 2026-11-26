@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "input_images": 256,
+  "dimensions": [
+    128,
+    128
+  ],
+  "pixels_per_operation": 4194304,
+  "operations": [
+    "gaussian",
+    "sobel",
+    "threshold",
+    "sharpen",
+    "denoise_sobel"
+  ],
+  "total_operation_pixels": 20971520,
+  "pixel_mismatches": {
+    "gaussian": 0,
+    "sobel": 0,
+    "threshold": 0,
+    "sharpen": 0,
+    "denoise_sobel": 0
+  },
+  "numpy_reference_ms": {
+    "gaussian": 242.256,
+    "sobel": 228.326,
+    "threshold": 32.974,
+    "sharpen": 87.508,
+    "denoise_sobel": 507.64
+  },
+  "visual_samples": 2,
+  "notes": "CUDA kernel time excludes file I/O and host-device transfers; NumPy reference time is a vectorized CPU baseline."
+}

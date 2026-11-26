@@ -1,0 +1,13 @@
+Generated 256 synthetic inspection images at 128x128 (4,194,304 pixels), seed=2026
+GPU: NVIDIA GeForce GTX 1650 (device 0)
+Batch: 256 images, 128x128 each, 4194304 pixels per filter
+CUDA shared-memory tile: 16x16 outputs plus one-pixel halo
+Operation gaussian: 1.082 ms, 3875.691 megapixels/s
+Operation sobel: 0.530 ms, 7912.109 megapixels/s
+Operation threshold: 0.525 ms, 7994.145 megapixels/s
+Operation sharpen: 0.529 ms, 7924.546 megapixels/s
+Operation denoise_sobel: 0.864 ms, 4855.777 megapixels/s
+Output directory: data\output
+Per-image metrics: data\output\image_metrics.csv
+Verification: PASS - 256 images, 20,971,520 operation-pixels checked, mismatches=0
+Artifacts: proof
